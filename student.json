@@ -1,0 +1,95 @@
+{
+  "assignment": "Web Development Practical Assignment - Unit 5",
+  "owner": "Akanksha Kriti",
+  "ownerErp": "RU-26-00118",
+  "students": [
+    {
+      "erp": "RU-26-00118",
+      "name": "Akanksha Kriti",
+      "branch": "CSE",
+      "semester": 4,
+      "cgpa": 9.18,
+      "attendance": 94,
+      "status": "Active",
+      "email": "akanksha.kriti@university.edu",
+      "subjects": ["Web Development", "DSA", "DBMS", "Operating Systems"]
+    },
+    {
+      "erp": "RU-26-00104",
+      "name": "Ananya Sharma",
+      "branch": "CSE",
+      "semester": 4,
+      "cgpa": 8.85,
+      "attendance": 91,
+      "status": "Active",
+      "email": "ananya.sharma@university.edu",
+      "subjects": ["Web Development", "Computer Networks", "DBMS"]
+    },
+    {
+      "erp": "RU-26-00112",
+      "name": "Rohan Verma",
+      "branch": "IT",
+      "semester": 4,
+      "cgpa": 8.42,
+      "attendance": 86,
+      "status": "Active",
+      "email": "rohan.verma@university.edu",
+      "subjects": ["Web Technologies", "Java", "Software Engg."]
+    },
+    {
+      "erp": "RU-26-00127",
+      "name": "Priya Patel",
+      "branch": "CSE",
+      "semester": 4,
+      "cgpa": 8.95,
+      "attendance": 92,
+      "status": "Active",
+      "email": "priya.patel@university.edu",
+      "subjects": ["Web Development", "DSA", "Python"]
+    },
+    {
+      "erp": "RU-26-00131",
+      "name": "Aditya Kumar",
+      "branch": "ECE",
+      "semester": 4,
+      "cgpa": 7.64,
+      "attendance": 73,
+      "status": "Review",
+      "email": "aditya.kumar@university.edu",
+      "subjects": ["Embedded Systems", "Signals", "HTML/CSS"]
+    },
+    {
+      "erp": "RU-26-00139",
+      "name": "Sneha Singh",
+      "branch": "IT",
+      "semester": 4,
+      "cgpa": 8.71,
+      "attendance": 89,
+      "status": "Active",
+      "email": "sneha.singh@university.edu",
+      "subjects": ["Web Development", "DBMS", "Cloud Basics"]
+    },
+    {
+      "erp": "RU-26-00145",
+      "name": "Karan Mehta",
+      "branch": "CSE",
+      "semester": 4,
+      "cgpa": 8.12,
+      "attendance": 84,
+      "status": "Active",
+      "email": "karan.mehta@university.edu",
+      "subjects": ["Operating Systems", "Web Dev", "DSA"]
+    },
+    {
+      "erp": "RU-26-00152",
+      "name": "Neha Gupta",
+      "branch": "BCA",
+      "semester": 4,
+      "cgpa": 8.63,
+      "attendance": 90,
+      "status": "Active",
+      "email": "neha.gupta@university.edu",
+      "subjects": ["Frontend Dev", "JSON & APIs", "DBMS"]
+    }
+  ]
+}
